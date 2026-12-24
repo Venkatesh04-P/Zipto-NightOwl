@@ -21,9 +21,9 @@ BASE_DIR = Path(__file__).resolve().parent
 # --------------------------------------------------
 
 @st.cache_data
-def load_data():
+def load_data(uploaded_file):
 
-    df = pd.read_csv(BASE_DIR / "orders.csv")
+    df = pd.read_csv(uploaded_file)
 
     # Remove duplicate order IDs
     df = df.drop_duplicates(
@@ -143,7 +143,18 @@ def load_data():
     return df
 
 
-df = load_data()
+st.title("🌙 Zipto NightOwl Business Dashboard")
+
+uploaded_file = st.file_uploader(
+    "Upload Zipto orders.csv",
+    type=["csv"]
+)
+
+if uploaded_file is None:
+    st.info("Please upload the orders.csv file to view the dashboard.")
+    st.stop()
+
+df = load_data(uploaded_file)
 
 # --------------------------------------------------
 # DASHBOARD HEADER
