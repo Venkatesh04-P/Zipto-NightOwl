@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.pyc
+venv/
+.venv/
+.streamlit/secrets.toml
+orders.csv
+customers.csv
+stores.csv
+riders.csv
+experiment_assignment.csv
+cost_sheet.json
+cost_rider_by_hour.csv
+analysis_backup.py
+check_night_share.py
