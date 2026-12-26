@@ -145,6 +145,27 @@ def load_data(uploaded_file):
 
 st.title("🌙 Zipto NightOwl Business Dashboard")
 
+st.info("""
+### Why is CSV upload required?
+
+The Zipto NightOwl dashboard uses the original challenge
+dataset to calculate business metrics, generate charts,
+and analyse day-versus-night performance.
+
+The dataset is kept separate from the dashboard application
+and GitHub repository to keep deployment lightweight.
+
+### How to use the dashboard
+
+1. Download the original orders.csv dataset.
+2. Upload the file using the option below.
+3. Wait for the data to process.
+4. Explore the interactive charts, filters and business insights.
+
+**Dataset:** [Download orders.csv](https://drive.google.com/file/d/1Fh3ERyXX4IXI5-XT8Qx4qyo5lNaJOJ9b/view?usp=sharing)
+
+""", icon="ℹ️")
+
 uploaded_file = st.file_uploader(
     "Upload Zipto orders.csv",
     type=["csv"]
