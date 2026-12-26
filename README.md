@@ -3,6 +3,14 @@
 **India AI Open – Round 2 Data Analyst Challenge**
 
 
+## Dataset Download
+
+Download the original orders dataset here:
+
+[Download orders.csv](https://drive.google.com/file/d/1Fh3ERyXX4IXI5-XT8Qx4qyo5lNaJOJ9b/view?usp=drive_link)
+
+After downloading, upload the file in the live dashboard.
+
 ## Project Links
 
 - **GitHub Repository:** https://github.com/Venkatesh04-P/Zipto-NightOwl
