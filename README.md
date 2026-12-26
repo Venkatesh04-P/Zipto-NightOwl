@@ -2,8 +2,14 @@
 
 **India AI Open – Round 2 Data Analyst Challenge**
 
-## About the Project
 
+## Project Links
+
+- **GitHub Repository:** https://github.com/Venkatesh04-P/Zipto-NightOwl
+- **Live Dashboard:** https://zipto-nightowl-uun6hmb3v78frn573svnep.streamlit.app/
+- **Project Report:** https://drive.google.com/file/d/1y-u3djEEMizjLHI_2SLHnJTu8iXWQhsE/view?usp=drive_link
+
+## About the Project
 Zipto NightOwl is a data analysis project based on a food delivery dataset.
 
 The main aim is to understand how food delivery orders perform during day and night. I used Python to clean the data, analyse business questions, calculate important metrics and create charts. I also developed an interactive dashboard using Streamlit.
